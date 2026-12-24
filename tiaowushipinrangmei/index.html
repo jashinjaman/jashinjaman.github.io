@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跳舞视频_热门跳舞视频在线看_舞蹈教学视频合集</title>
+<meta name="description" content="跳舞视频平台聚合热门跳舞视频与舞蹈教学视频，提供零基础学舞教程、每日热门跳舞视频推荐与舞蹈视频合集，在线观看与收藏都更方便。">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="跳舞视频_热门跳舞视频在线看_舞蹈教学视频合集">
+<meta property="og:description" content="跳舞视频平台聚合热门跳舞视频与舞蹈教学视频，提供零基础学舞教程与每日热门跳舞视频推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#ff5a8a;
+  --brand-3:#19b8a6;
+  --ink:#181728;
+  --ink-2:#4a4a63;
+  --line:#e5e4f0;
+  --bg:#f7f7fc;
+  --bg-2:#ffffff;
+  --shadow:0 10px 30px rgba(40,32,110,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--brand);
+  outline-offset:3px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.1rem,2vw,1.35rem);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  position:relative;
+}
+.logo .dot::after{
+  content:"";position:absolute;inset:9px;
+  border:2.5px solid #fff;border-radius:50%;
+  border-right-color:transparent;
+}
+.logo span{background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+nav a:hover,nav a:focus{background:#efeaff;color:var(--brand)}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;
+  width:46px;height:42px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 88% -8%,rgba(255,90,138,.30),transparent 60%),
+    radial-gradient(700px 500px at 6% 10%,rgba(91,61,245,.35),transparent 62%),
+    linear-gradient(160deg,#231f57,#4a2fb8 55%,#7b3de0);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,5.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.24;margin:.4rem 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,#ffd86b,#ff8fb1);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:rgba(255,255,255,.86);font-size:clamp(.95rem,1.3vw,1.08rem);margin:0 0 1.6rem;max-width:38rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.75rem 1.4rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:linear-gradient(135deg,#ffd86b,#ff8fb1);color:#2a1a4d;box-shadow:0 12px 26px rgba(255,120,150,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,120,150,.45)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:0 26px 60px rgba(10,6,40,.5);aspect-ratio:4/3;object-fit:cover}
+.play-chip{
+  position:absolute;left:1rem;bottom:1rem;display:flex;align-items:center;gap:.6rem;
+  background:rgba(18,14,45,.72);backdrop-filter:blur(8px);padding:.55rem .95rem;border-radius:14px;
+  font-size:.85rem;color:#fff;border:1px solid rgba(255,255,255,.2);
+}
+.play-chip b{color:#ffd86b}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.8rem,4vw,3rem)}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:1rem}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.7rem);letter-spacing:.01em}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.78)}
+/* sections */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:58rem;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:#efeaff;padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+h2{font-size:clamp(1.4rem,2.9vw,2.1rem);line-height:1.32;margin:.2rem 0 .8rem}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem);margin:0 0 .5rem;line-height:1.4}
+.sec-head p{color:var(--ink-2);margin:0}
+/* filter */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:.9rem 1rem;
+}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.88rem;
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;transition:all .22s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:11rem;flex:1;background:#fbfbfe;color:var(--ink);
+}
+.search-box input::placeholder{color:#9a98b3}
+.hint{font-size:.82rem;color:var(--ink-2);min-height:1.4em;flex-basis:100%}
+/* card grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d6d0ff}
+.card.hidden{display:none}
+.thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eee}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.thumb .tag{
+  position:absolute;left:.7rem;top:.7rem;font-size:.74rem;font-weight:600;
+  background:rgba(24,23,40,.72);color:#fff;padding:.22rem .62rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.thumb .dur{
+  position:absolute;right:.7rem;bottom:.7rem;font-size:.74rem;background:rgba(24,23,40,.75);
+  color:#fff;padding:.18rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.meta{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:#7d7b96;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;cursor:pointer;
+  background:#f4f3fd;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;
+  padding:.36rem .75rem;transition:all .22s;
+}
+.act:hover{background:#eae6ff;color:var(--brand)}
+.act[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.like[data-on="true"]{background:var(--brand-2);border-color:var(--brand-2)}
+/* two column */
+.cols{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.panel{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,2.4vw,2rem)}
+.panel h3{margin-top:1.2rem}
+.panel h3:first-child{margin-top:0}
+.panel p{color:var(--ink-2);margin:.3rem 0 .9rem}
+.list-check{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.list-check li{
+  display:flex;gap:.65rem;font-size:.92rem;color:var(--ink-2);
+  background:#f9f8fe;border-radius:12px;padding:.65rem .85rem;border:1px solid #efedfb;
+}
+.list-check li::before{
+  content:"✔";color:var(--brand-3);font-weight:700;flex:0 0 auto;
+}
+.aside-cta{
+  background:linear-gradient(150deg,#221d55,#5b3df5);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.3rem,2.6vw,2rem);box-shadow:var(--shadow);
+}
+.aside-cta h3{color:#fff}
+.aside-cta p{color:rgba(255,255,255,.82);font-size:.9rem}
+.aside-cta .btn-primary{width:100%;justify-content:center}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:s}
+.step{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;transition:border-color .25s,transform .25s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;width:34px;height:34px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem;
+  box-shadow:0 8px 18px rgba(91,61,245,.32);
+}
+.step h3{margin-top:.5rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+/* ranking */
+.rank{display:grid;gap:.85rem;counter-reset:r}
+.rank-item{
+  display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:1rem;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:.85rem 1.1rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.rank-item:hover{transform:translateX(5px);border-color:#d5cfff;box-shadow:var(--shadow)}
+.rank-item .no{
+  counter-increment:r;width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),#8b6bff);
+}
+.rank-item:nth-child(1) .no{background:linear-gradient(135deg,#ffb02e,#ff6b4a)}
+.rank-item:nth-child(2) .no{background:linear-gradient(135deg,#ff5a8a,#c43ad0)}
+.rank-item:nth-child(3) .no{background:linear-gradient(135deg,#19b8a6,#2b8ef5)}
+.rank-item .no::after{content:counter(r)}
+.rank-item h3{font-size:1rem;margin:0}
+.rank-item small{color:#7d7b96;font-size:.78rem}
+.score{font-weight:800;color:var(--brand);font-size:.95rem;font-variant-numeric:tabular-nums}
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;
+  transition:border-color .25s;
+}
+details[open]{border-color:#cfc7ff}
+summary{
+  cursor:pointer;font-weight:600;padding:1rem 0;list-style:none;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;font-size:.96rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.05rem;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1.05rem;color:var(--ink-2);font-size:.9rem}
+/* footer */
+footer.site{
+  background:linear-gradient(170deg,#1b1740,#2b2560);color:rgba(255,255,255,.8);
+  padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site p{font-size:.88rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site li a{font-size:.88rem;color:rgba(255,255,255,.76);transition:color .2s}
+footer.site li a:hover{color:#ffd86b}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:rgba(255,255,255,.6);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast + thanks */
+#toast,#creator{
+  position:fixed;z-index:120;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+}
+#toast{
+  left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:rgba(24,23,40,.94);color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(20,15,60,.35);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#creator{
+  inset:0;display:flex;align-items:center;justify-content:center;
+  background:rgba(18,14,45,.55);padding:1.2rem;transform:scale(.98);
+}
+#creator.show{opacity:1;pointer-events:auto;transform:scale(1)}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(20,15,60,.4);
+}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-box .close{float:right;background:#f2f1fb;border:none;border-radius:10px;width:32px;height:32px;cursor:pointer;color:var(--ink-2)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.05rem;box-shadow:0 12px 26px rgba(91,61,245,.36);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .cols{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 18px 30px rgba(40,32,110,.14);display:none;padding:.6rem 4vw 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.15rem}
+  nav a{padding:.6rem .9rem;border-radius:12px}
+  .filters{padding:.8rem}
+  .search-box{margin-left:0;width:100%}
+  .rank-item{grid-template-columns:44px 1fr;row-gap:.3rem}
+  .rank-item .score{grid-column:2;justify-self:start}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-visual img{aspect-ratio:16/10}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .btn{width:100%;justify-content:center}
+  .card-actions .act{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="跳舞视频 首页"><span class="dot" aria-hidden="true"></span><span>跳舞视频</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="primaryNav"><span></span></button>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">精选视频</a></li>
+        <li><a href="#guide">教学解析</a></li>
+        <li><a href="#ranking">热门榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">创作者投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">每日更新 · 舞蹈视频精选</span>
+        <h1 id="heroTitle">跳舞视频，让每一个跟随节拍的瞬间<em>都值得被看见</em></h1>
+        <p>从热门跳舞视频榜单到零基础舞蹈教学视频，我们把散落在各处的精彩舞步整理到一起。无论想看最新的说唱摇摆曲还是安静的手势舞，这里都有清晰的跳舞视频与耐心的分解节奏，帮你把喜欢的那段舞真正跳出来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">立即观看精选跳舞视频</a>
+          <a class="btn btn-ghost" href="#guide">学习舞蹈教学视频</a>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.pexels.com/photos/175658/pexels-photo-175658.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="舞台上正在录制跳舞视频的舞者，灯光下动作舒展有力" loading="lazy" width="1200" height="900">
+        <figcaption class="play-chip">本周播放峰值 <b>128.6 万次</b> · 跳舞视频</figcaption>
+      </figure>
+    </div>
+    <div class="wrap stats" aria-label="平台数据概览">
+      <div class="stat"><b>3,860+</b><span>在库跳舞视频</span></div>
+      <div class="stat"><b>1,240+</b><span>舞蹈教学视频</span></div>
+      <div class="stat"><b>86 万</b><span>月度观看人次</span></div>
+      <div class="stat"><b>26 位</b><span>入驻舞蹈讲解人</span></div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Videos</span>
+        <h2 id="libraryTitle">精选跳舞视频合集：按舞种与难度挑选</h2>
+        <p>所有视频均标注舞种、时长与动作难度，点选下方标签可以快速筛选，也可以直接输入关键词查找对应的跳舞视频。喜欢的内容可以点亮爱心或收藏，方便下次回看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="跳舞视频筛选与搜索">
+        <button class="filter-btn" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="filter-btn" data-filter="hiphop" aria-pressed="false" type="button">街舞视频</button>
+        <button class="filter-btn" data-filter="jazz" aria-pressed="false" type="button">爵士舞视频</button>
+        <button class="filter-btn" data-filter="chinese" aria-pressed="false" type="button">古典舞视频</button>
+        <button class="filter-btn" data-filter="basic" aria-pressed="false" type="button">零基础教学</button>
+        <button class="filter-btn" data-filter="duet" aria-pressed="false" type="button">双人合跳</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索跳舞视频</label>
+          <input id="searchInput" type="search" placeholder="输入舞种、曲名或动作关键词" autocomplete="off">
+        </div>
+        <p class="hint" id="filterHint" role="status">当前展示全部跳舞视频，共 8 条精选内容。</p>
+      </div>
+
+      <div class="grid" id="videoGrid">
+        <article class="card" data-cat="hiphop" data-keys="街舞 跳动 律动 零基础 说唱">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&w=800" alt="街头风格跳舞视频中舞者的律动片段，城市夜景灯光" loading="lazy" width="800" height="500">
+            <span class="tag">街舞视频</span><span class="dur">03:42</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜色里的律动：入门街舞跳舞视频</h3>
+            <p>以四个八拍为基础，讲清重心下沉与肩部放松的关系，适合刚接触街舞跳舞视频的朋友反复跟跳。</p>
+            <div class="meta"><span>难度 ★★☆</span><span>观看 18.4 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="184000" data-on="false">♡ 喜欢 <span>184000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basic" data-keys="零基础 教学 节拍 呼吸 入门">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/1701194/pexels-photo-1701194.jpeg?auto=compress&cs=tinysrgb&w=800" alt="室内落地镜前的零基础舞蹈教学视频拍摄现场" loading="lazy" width="800" height="500">
+            <span class="tag">零基础教学</span><span class="dur">06:18</span>
+          </div>
+          <div class="card-body">
+            <h3>零基础舞蹈教学视频：先学会数拍再学动作</h3>
+            <p>把一段跳舞视频拆成节拍、脚步、上身三个层次，逐层叠加，课堂式讲解让你跟得上每一个口令。</p>
+            <div class="meta"><span>难度 ★☆☆</span><span>观看 26.1 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="261000" data-on="false">♡ 喜欢 <span>261000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="chinese" data-keys="古典舞 中国风 身韵 手势 转体">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/2950504/pexels-photo-2950504.jpeg?auto=compress&cs=tinysrgb&w=800" alt="中国风古典舞视频中舞者拉伸手臂与转身的身韵片段" loading="lazy" width="800" height="500">
+            <span class="tag">古典舞视频</span><span class="dur">04:55</span>
+          </div>
+          <div class="card-body">
+            <h3>水袖轻扬：古典舞跳舞视频里的身韵细节</h3>
+            <p>从提沉、含腆到手腕的圆润走线，这段跳舞视频逐帧展示气息如何带动动作，值得慢放观看。</p>
+            <div class="meta"><span>难度 ★★★</span><span>观看 12.7 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="127000" data-on="false">♡ 喜欢 <span>127000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jazz" data-keys="爵士舞 律动 卡点 舞台 表演">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/1142950/pexels-photo-1142950.jpeg?auto=compress&cs=tinysrgb&w=800" alt="爵士舞跳舞视频中的舞台卡点表演，舞者动作幅度大" loading="lazy" width="800" height="500">
+            <span class="tag">爵士舞视频</span><span class="dur">03:10</span>
+          </div>
+          <div class="card-body">
+            <h3>卡点爵士舞视频：三分钟练出干净的线条感</h3>
+            <p>重点讲解髋部与手臂方向的配合，这一段跳舞视频的卡点设计清晰，适合作为日常体能训练的跟练素材。</p>
+            <div class="meta"><span>难度 ★★☆</span><span>观看 21.3 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="213000" data-on="false">♡ 喜欢 <span>213000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hiphop" data-keys="街舞 freestyle 自由 编舞 分段">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/881585/pexels-photo-881585.jpeg?auto=compress&cs=tinysrgb&w=800" alt="街舞自由风格的跳舞视频片段，舞者在地面做出定格动作" loading="lazy" width="800" height="500">
+            <span class="tag">街舞视频</span><span class="dur">05:07</span>
+          </div>
+          <div class="card-body">
+            <h3>街舞跳舞视频：自由编舞的八种起步方式</h3>
+            <p>把常见起步动作整理成八个可自由组合的模块，看完这段跳舞视频，你能自己接出至少三套小组合。</p>
+            <div class="meta"><span>难度 ★★★</span><span>观看 15.9 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="159000" data-on="false">♡ 喜欢 <span>159000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="duet" data-keys="双人 合跳 配合 默契 排练">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/358042/pexels-photo-358042.jpeg?auto=compress&cs=tinysrgb&w=800" alt="双人跳舞视频中两位舞者同步旋转的合影式画面" loading="lazy" width="800" height="500">
+            <span class="tag">双人合跳</span><span class="dur">04:20</span>
+          </div>
+          <div class="card-body">
+            <h3>双人合跳跳舞视频：不靠口令也能对齐的默契训练</h3>
+            <p>用呼吸和眼神替代口令，两人同步的练习方法在这里讲得格外细致，适合想录制双人跳舞视频的组合。</p>
+            <div class="meta"><span>难度 ★★☆</span><span>观看 9.8 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="98000" data-on="false">♡ 喜欢 <span>98000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basic" data-keys="瑜伽 拉伸 热身 恢复 舞蹈">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=800" alt="跳完舞后进行拉伸放松的练习者，准备进入下一段舞蹈教学视频" loading="lazy" width="800" height="500">
+            <span class="tag">零基础教学</span><span class="dur">07:35</span>
+          </div>
+          <div class="card-body">
+            <h3>跳前热身与跳后放松：配套教学视频</h3>
+            <p>十分钟完整流程，覆盖脚踝、髋关节与肩颈。把这段跳舞视频安排在课前课后，动作幅度会稳定很多。</p>
+            <div class="meta"><span>难度 ★☆☆</span><span>观看 22.4 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="224000" data-on="false">♡ 喜欢 <span>224000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jazz" data-keys="爵士舞 表情 管理 镜头 表演">
+          <div class="thumb">
+            <img src="https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg?auto=compress&cs=tinysrgb&w=800" alt="爵士舞者面对镜头的跳舞视频拍摄，表情与姿态同步" loading="lazy" width="800" height="500">
+            <span class="tag">爵士舞视频</span><span class="dur">02:48</span>
+          </div>
+          <div class="card-body">
+            <h3>镜头前的爵士舞视频：表情管理与走位节奏</h3>
+            <p>同样一套动作，为什么拍成跳舞视频之后效果差别很大？镜头距离、留白与眼神方向是关键。</p>
+            <div class="meta"><span>难度 ★★☆</span><span>观看 11.2 万</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-like="112000" data-on="false">♡ 喜欢 <span>112000</span></button>
+              <button class="act save" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How to Learn</span>
+        <h2>舞蹈教学视频的四个关键环节</h2>
+        <p>一段跳舞视频能不能被顺利学会，往往不取决于动作难度，而在于拆解顺序与练习节奏。下面是我们在整理大量舞蹈教学视频时总结出的通用路径，按它练习会事半功倍。</p>
+      </div>
+
+      <div class="cols">
+        <div class="panel">
+          <h3>一、先听清音乐，再动手</h3>
+          <p>绝大多数舞蹈教学视频在上课前都会先放一段完整音乐，让人先听到重拍在哪里。建议不要跳过这一步：用脚轻轻点地，把歌曲分成八拍的小段，心里默数 1-2-3-4。当鼓点成为你的本能反应，后面看跳舞视频记动作会轻松很多。很多人抱怨动作总记不住，其实问题往往出在根本不知道重拍落在哪。</p>
+          <p>如果你正在跟的一段跳舞视频节奏偏快，可以先把播放速度降到零点七五倍，等身体记住路线后再恢复原速。速度调节是舞蹈教学视频里最容易被忽视却最有效的学习工具。</p>
+
+          <h3>二、把一个八拍拆成三个层次</h3>
+          <p>专业的舞蹈教学视频会把动作拆成脚步、髋部与上肢三个层次，并且分别演示。第一遍只看脚，第二遍只看腰与髋部，第三遍只动手臂。这样拆分的好处是，你不会被同时出现的多个信息淹没。等三层都能独立完成，再合起来，往往两遍就能连贯做出整段跳舞视频里的动作。</p>
+          <p>另外，注意观察舞者的重心变化。站得稳不稳、有没有把重心压在支撑腿上，是区分“学会了动作”和“跳得好看”的分水岭。</p>
+
+          <h3>三、录像回看，用第三方视角纠正</h3>
+          <p>对着镜子练习是一种方式，但它会让你只看到正面。把手机架起来，自己录一段，再对照原版跳舞视频，你会立刻发现肩部是否耸起、膝盖是否内扣、拍子是否抢前。这个过程看起来有点残酷，却是成长最快的环节。</p>
+          <p>建议每次练习只设一个观察指标，比如这周只看“有没有跟准拍子”，下周只看“手臂线条是否延伸”。指标越单一，改进越明确。</p>
+
+          <h3>四、从模仿到表达</h3>
+          <p>当动作已经熟练，就到了最后一步：把跳舞视频里舞者的情绪、呼吸和自己身体的状态结合起来。同一段动作，放松着跳和紧张着跳，呈现出来的味道完全不同。这时候可以反复播放原版跳舞视频，捕捉舞者换气的位置与小表情，让动作从“完成”走向“表达”。</p>
+
+          <ul class="list-check">
+            <li>每天十分钟的律动练习，比周末一次练两小时更有效</li>
+            <li>跟练时把手机角度固定，方便回看对比姿势</li>
+            <li>热身别省，脚踝与髋关节活动到位再进动作</li>
+            <li>先收藏两到三段跳舞视频，练熟再换新的</li>
+            <li>练习结束后记录一句感受，下一次知道从哪里接上</li>
+          </ul>
+        </div>
+
+        <div class="aside-side">
+          <div class="aside-cta" style="margin-bottom:1.4rem">
+            <h3>想被更多人看到你的跳舞视频？</h3>
+            <p>把录制好的跳舞视频提交给我们，通过内容审核后会进入每日更新通道，与热门榜单一起展示。</p>
+            <button class="btn btn-primary" type="button" id="openCreator">进入投稿入口</button>
+          </div>
+          <div class="panel">
+            <h3>本期舞蹈视频看点</h3>
+            <p>过去七天，播放增长最快的一类跳舞视频是“慢节奏更易跟练”的教室视角片段，平均完播率达到 78%。观众明显更偏爱能看到脚步与全身的机位，而非只拍上半身的特写。</p>
+            <p>与之相对，卡点剪辑型跳舞视频的收藏率最高，很多人是先把视频收藏起来，等有空再逐段练习。这也说明收藏按钮对观看体验的重要性。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankingTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Weekly Chart</span>
+        <h2 id="rankingTitle">本周热门跳舞视频榜单</h2>
+        <p>依据播放完成度、收藏与转发综合计算，榜单每日更新一次。排名靠前的跳舞视频，通常兼具清晰的机位、友好的教学节奏和让人想立刻跟练的音乐。</p>
+      </div>
+      <div class="rank">
+        <div class="rank-item">
+          <div class="no" aria-hidden="true"></div>
+          <div>
+            <h3>十秒卡点挑战：人人都能上手的跳舞视频</h3>
+            <small>街舞视频 · 动作简单但节拍鲜明 · 适合录同款</small>
+          </div>
+          <div class="score">98.6</div>
+        </div>
+        <div class="rank-item">
+          <div class="no" aria-hidden="true"></div>
+          <div>
+            <h3>落地镜前的爵士舞教学：三段循环不腻</h3>
+            <small>爵士舞视频 · 分解清晰 · 新手练习量刚好</small>
+          </div>
+          <div class="score">96.2</div>
+        </div>
+        <div class="rank-item">
+          <div class="no" aria-hidden="true"></div>
+          <div>
+            <h3>中国风手势舞：慢速版与常速版对照</h3>
+            <small>古典舞视频 · 双速对比 · 手势路线一目了然</small>
+          </div>
+          <div class="score">94.7</div>
+        </div>
+        <div class="rank-item">
+          <div class="no" aria-hidden="true"></div>
+          <div>
+            <h3>双人合跳默契训练：不用口令也能对齐</h3>
+            <small>双人合跳 · 呼吸代替数拍 · 适合组队录制</small>
+          </div>
+          <div class="score">91.3</div>
+        </div>
+        <div class="rank-item">
+          <div class="no" aria-hidden="true"></div>
+          <div>
+            <h3>十分钟热身放松流程：课前课后都用得上</h3>
+            <small>零基础教学 · 关节活动充分 · 跟练负担小</small>
+          </div>
+          <div class="score">89.5</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Practice Path</span>
+        <h2>从刷跳舞视频到真正跳出来</h2>
+        <p>不少人的路径都是：刷到一段喜欢的跳舞视频，收藏起来，然后就再也没有然后。想打破这个循环，可以把过程切成四段，每段只完成一件事。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选一段，别贪多</h3>
+          <p>先挑一段时长在三分钟以内、动作重复率高的跳舞视频。重复的结构最容易建立身体记忆。</p>
+        </div>
+        <div class="step">
+          <h3>只看不跳，先记路线</h3>
+          <p>完整看三遍，不跟着做，只记动作顺序和方向。大脑先有地图，身体才不容易迷路。</p>
+        </div>
+        <div class="step">
+          <h3>慢速拆分，逐个八拍</h3>
+          <p>调到零点七五倍速，一次只练一个八拍，练到不用想就能做出来再进入下一段。</p>
+        </div>
+        <div class="step">
+          <h3>连起来，录下来</h3>
+          <p>原速完整跳两遍并录像，回看时对照原版跳舞视频，找出一个最想改的地方就好。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2);max-width:60rem">
+        这也是我们整理舞蹈教学视频时的排序逻辑：让零基础的朋友能按顺序进入，而不是一上来就被高难度片段劝退。当作一份随手可查的跳舞视频清单，也是很实际的一种用法。
+      </p>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2>加入跳舞视频创作与交流</h2>
+        <p>一个跳舞视频被更多人看到，往往不是因为技术有多高，而是因为镜头稳、讲解清楚、情绪真诚。我们欢迎教室老师、学生社团、个人爱好者一起参与内容建设。</p>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <h3>投稿要求</h3>
+          <p>时长建议在两分钟到八分钟之间，画面需保持水平且能看到全身或至少大腿以上；如果是教学类跳舞视频，请在开头说明舞种、难度与建议练习次数。音频请使用自己有权使用的音乐，或注明授权来源。</p>
+          <h3>内容审核</h3>
+          <p>提交后一般会在三个工作日内完成初审。审核关注点包括画面清晰度、动作示范是否安全、以及描述是否与实际内容一致。涉及高风险动作的跳舞视频，需要在画面中给出充分的热身提示。</p>
+          <h3>分享与署名</h3>
+          <p>通过审核后，作品会带上创作者信息展示，并进入每日更新与热门榜单候选池。你可以随时申请修改标题与简介，我们保留对不当表述进行调整的权利，以保证观看体验。</p>
+        </div>
+        <div class="aside-side">
+          <div class="aside-cta" style="margin-bottom:1.4rem">
+            <h3>现在就提交一段</h3>
+            <p>把你最满意的一段跳舞视频交给我们，也把练舞的心得写下来，说不定正好帮到另一个人。</p>
+            <button class="btn btn-primary" type="button" id="openCreator2">填写投稿信息</button>
+          </div>
+          <div class="panel">
+            <h3>近期活动</h3>
+            <p>十二月开启“每日一段”跟练计划，连续七天提交打卡记录的朋友，作品会集中展示在跳舞视频精选页面的推荐位。参与者不需要专业背景，把练习过程老实记录下来的跳舞视频同样受欢迎。</p>
+            <p>同时开放“舞种入门讲解人”招募，只要你愿意把某一个基础动作讲明白，就值得获得推荐。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于跳舞视频的常见问题</h2>
+        <p>这些问题来自读者留言与投稿反馈，整理如下，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>完全零基础，应该先看哪类跳舞视频？</summary>
+          <p>建议从教室正面机位的零基础教学视频开始，画面能看到全身与脚步。先跟一段节拍明确、动作重复的跳舞视频，把最基本的律动练熟，再挑战有难度的编舞，学习曲线会平缓很多。</p>
+        </details>
+        <details>
+          <summary>为什么我跟着跳舞视频练，总是抢拍子？</summary>
+          <p>抢拍多半是因为只看动作没听重拍。练习时先把动画关掉，只放音乐用脚点拍，确认自己能在鼓点上稳定停留；之后再打开教学视频，把动作对到拍子上，速度问题通常就解决了。</p>
+        </details>
+        <details>
+          <summary>跳舞视频里动作幅度大，我怕受伤怎么办？</summary>
+          <p>热身不能省。活动脚踝、髋关节与肩颈至少五分钟，再按自己的柔韧度调整动作幅度。任何跳跃或深蹲类的跳舞视频，都建议在平整地面并穿有支撑的鞋进行。</p>
+        </details>
+        <details>
+          <summary>收藏的跳舞视频太多，怎么安排练习？</summary>
+          <p>每次只练一到两段，练到能完整跳完再换新的。把收藏夹当待办清单，而不是资料库，完成一段就取下，身体记忆会更牢。</p>
+        </details>
+        <details>
+          <summary>我录的跳舞视频能不能投稿？需要专业设备吗？</summary>
+          <p>不需要。手机固定在支架上，保证光线均匀、画面居中即可。我们更看重动作示范是否清晰、节奏是否友好，专业的跳舞视频并不需要昂贵的设备才能拍出来。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>跳舞视频</h3>
+        <p>一个专注跳舞视频与舞蹈教学视频的内容站点，把好找的、好学的、好看的片段集中到一处，陪你把喜欢的舞蹈跳出来。</p>
+        <p>每日更新热门跳舞视频，每周更新热门榜单与教学解析。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#library">精选跳舞视频</a></li>
+          <li><a href="#guide">舞蹈教学视频解析</a></li>
+          <li><a href="#ranking">热门跳舞视频榜单</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#join">舞蹈视频投稿</a></li>
+          <li><a href="#steps">跟练路径说明</a></li>
+          <li><a href="#library" id="copyLinkBtn">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 跳舞视频 内容平台 · 页面信息更新于 2026 年 12 月 3 日</span>
+      <span>观看与练习时请注意安全，量力而行</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="creator" role="dialog" aria-modal="true" aria-labelledby="creatorTitle" aria-hidden="true">
+  <div class="modal-box">
+    <button class="close" type="button" id="closeCreator" aria-label="关闭投稿弹窗">✕</button>
+    <h3 id="creatorTitle">跳舞视频投稿入口</h3>
+    <p>请填写舞种、难度与视频简介，我们会尽快完成初审。你的跳舞视频将有机会出现在每日更新与热门榜单中。</p>
+    <p><label for="cTitle">视频标题</label><br><input id="cTitle" type="text" placeholder="例如：三分钟学会卡点爵士舞" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;margin-top:.4rem"></p>
+    <p><label for="cCat">舞种</label><br><input id="cCat" type="text" placeholder="街舞 / 爵士舞 / 古典舞 / 零基础教学" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;margin-top:.4rem"></p>
+    <button class="btn btn-primary" type="button" id="submitCreator" style="width:100%;justify-content:center;margin-top:.6rem">提交投稿</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* 结构化数据 */
+  var ld = {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"跳舞视频",
+    "url":location.href.split('#')[0],
+    "description":"跳舞视频平台，聚合热门跳舞视频与舞蹈教学视频，提供零基础学舞教程与每日精选。",
+    "inLanguage":"zh-CN",
+    "potentialAction":{
+      "@type":"SearchAction",
+      "target":location.href.split('#')[0]+"?q={search_term_string}",
+      "query-input":"required name=search_term_string"
+    }
+  };
+  var s = document.createElement('script');
+  s.type = "application/ld+json";
+  s.textContent = JSON.stringify(ld);
+  document.head.appendChild(s);
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('filterHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keys') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQuery = (q === '') || keys.indexOf(q) !== -1;
+      var visible = matchCat && matchQuery;
+      card.classList.toggle('hidden', !visible);
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      hint.textContent = '没有找到匹配的跳舞视频，换个关键词试试，比如“零基础”“卡点”或“古典舞”。';
+    }else{
+      hint.textContent = '当前展示 ' + shown + ' 条跳舞视频' + (activeFilter === 'all' ? '（全部）' : '（已按标签筛选）') + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+    }
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.act.like');
+    var saveBtn = card.querySelector('.act.save');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var on = likeBtn.getAttribute('data-on') === 'true';
+        var base = parseInt(likeBtn.getAttribute('data-like'), 10);
+        var num = likeBtn.querySelector('span');
+        if(on){
+          likeBtn.setAttribute('data-on','false');
+          likeBtn.firstChild.textContent = '♡ 喜欢 ';
+          num.textContent = base;
+        }else{
+          likeBtn.setAttribute('data-on','true');
+          likeBtn.firstChild.textContent = '♥ 已喜欢 ';
+          num.textContent = base + 1;
+        }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.getAttribute('data-on') === 'true';
+        saveBtn.setAttribute('data-on', on ? 'false' : 'true');
+        saveBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+        showToast(on ? '已取消收藏该跳舞视频' : '已收藏，方便下次跟练');
+      });
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        navLinks.forEach(function(a){
+          a.setAttribute('aria-current', (a.getAttribute('href') === '#' + e.target.id) ? 'true' : 'false');
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(sec){ io.observe(sec); });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('creator');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('cTitle').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openCreator').addEventListener('click', openModal);
+  document.getElementById('openCreator2').addEventListener('click', openModal);
+  document.getElementById('closeCreator').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitCreator').addEventListener('click', function(){
+    var t = document.getElementById('cTitle').value.trim();
+    if(!t){ showToast('请先填写跳舞视频标题'); return; }
+    closeModal();
+    showToast('投稿已收到，我们会在三个工作日内初审');
+    document.getElementById('cTitle').value = '';
+    document.getElementById('cCat').value = '';
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
